@@ -94,6 +94,15 @@
   background-color: rgb(241 100 30 / 8%);
 }
 
+/* Integration guide cards */
+.integration-guide-card {
+  background-color: rgb(var(--background-light));
+}
+
+.dark .integration-guide-card {
+  background-color: rgb(var(--background-dark));
+}
+
 /* Task platform guide cards */
 .task-platform-card {
   display: flex;
