@@ -1,0 +1,184 @@
+---
+title: "Connect your TikTok Shop"
+sidebarTitle: "TikTok Shop"
+icon: "tiktok"
+iconType: "brands"
+description: "Connect your TikTok Shop to compare video and livestream sales, flag low stock, track shipments and refunds, and create product drafts in bulk with Meowgic Task."
+keywords:
+  - Meowgic TikTok Shop integration
+  - TikTok Shop order management
+  - create multiple TikTok Shop listings
+  - TikTok Shop inventory management
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+## What can Task do for your TikTok Shop? {#use-task}
+
+Click **New task** in Meowgic. Tell Task what you want to check and how you’d like to see the results. If you manage several shops, include the shop name or select it when prompted.
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261214/5c7d6f19-0b5d-40e8-8e7d-2b97ebf4607a.png?x-oss-process=image/format,webp" alt="Meowgic Task answers a shop owner’s question with a summary of products, orders, and sales trends." />
+</Frame>
+
+| What you want to do | How Task can help |
+| :-- | :-- |
+| Review sales | Find bestsellers, break down sales by size and color, and compare sales from shoppable videos and livestreams |
+| Check stock and prices | Look up stock and prices for each variant (SKU) and apply changes you approve |
+| Fulfill orders | Find orders awaiting shipment, submit shipments in bulk, update tracking numbers, and track packages |
+| Handle returns and refunds | Review requests, estimate refunds, cancel eligible orders, and submit your decisions |
+| List new products | Check categories, required attributes, and images, then save drafts or submit listings for review |
+| Manage listings | Improve titles and descriptions, submit listings for review in bulk, or deactivate multiple listings |
+| Run promotions | Look up coupons. Create, edit, or end product discounts, flash sales, shipping discounts, and volume discounts |
+
+Your market and the permissions you grant determine what Task can access. The status of a listing or order also affects what you can change.
+
+### Did shoppable videos or livestreams drive last week’s sales growth? {#video-vs-live}
+
+You posted several videos and went live twice last week. Should you film more videos or schedule another stream? If Task can access sales data for both formats, ask it to compare the past two weeks.
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261215/445e8741-6b3c-4d9c-bbd5-ab468c6c667d.png?x-oss-process=image/format,webp" alt="The Meowgic cat compares two weeks of sales and points out that shoppable videos accounted for more of the increase than livestreams." />
+</Frame>
+
+```text wrap
+Compare units sold on TikTok Shop last week with the week before. Use Monday through Sunday for both weeks. Show shoppable videos and livestreams on separate rows, with the change in units sold for each. Mark missing data as unavailable instead of counting it as zero.
+```
+
+Here’s how to read a sample report.
+
+| Format | Previous week | Last week | Change |
+| :-- | --: | --: | --: |
+| Shoppable videos | 60 units | 150 units | +90 |
+| Livestreams | 120 units | 140 units | +20 |
+
+Videos outsold livestreams by only 10 units last week. The week-over-week comparison tells you where sales grew. **Video sales rose by 90 units, while livestream sales rose by 20.** Before planning your next shoot, check which videos brought in the most orders.
+
+<span id="check-stock-before-a-livestream" aria-hidden="true" className="block h-0" style={{ scrollMarginTop: "var(--scroll-mt)" }} />
+
+### Which sizes might sell out during tonight’s livestream? {#check-stock}
+
+A video featuring your black T-shirt takes off. You still have 100 shirts in stock, but only one is a medium. Give Task tonight’s product list so you can check stock by size and color before you go live.
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261214/20199c34-6e7e-49d1-8b99-0a49342d76ca.png?x-oss-process=image/format,webp" alt="Before a livestream, Meowgic Task checks stock by size and flags that only one black T-shirt remains in size M." />
+</Frame>
+
+```text wrap
+For each product on tonight’s TikTok Shop livestream list, show stock by color and size. Include units sold yesterday and over the past 7 days.
+
+Make two lists. Show sold-out SKUs first, then flag any remaining SKUs with less stock than yesterday’s sales. Don’t change inventory.
+```
+
+If you sold 18 medium black T-shirts yesterday and have just one left, check with the warehouse before the stream. If more won’t arrive in time, feature another color and tell the host which sizes have sold out.
+
+### After a rush of orders, which packages still need attention? {#track-shipments}
+
+The warehouse says yesterday’s orders went out, but some still show as awaiting shipment. Ask Task to separate orders without tracking numbers from packages with tracking numbers but no carrier scan.
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261215/f8b3e8f5-3933-47cd-934d-2ce79b4a43ee.png?x-oss-process=image/format,webp" alt="The Meowgic cat scans a barcode and sets aside a package that needs a tracking check." />
+</Frame>
+
+```text wrap
+Check yesterday’s TikTok Shop orders. Which ones are still awaiting shipment with no tracking number? Which packages have a tracking number but no pickup scan?
+
+List the order ID, tracking number, and latest tracking status for each package. Flag any missing tracking data. Don’t submit any shipments.
+```
+
+**A tracking number alone doesn’t confirm pickup.** Ask the warehouse which packages have gone out. If the carrier has a package but tracking still shows no scan, use the tracking number to follow up with the carrier.
+
+If a buyer has requested a refund, ask Task to show the request alongside the tracking history.
+
+```text wrap
+Find refund requests for these orders where the buyer says the package never arrived. Show the order ID, reason, estimated refund, and latest tracking status. Group packages marked as delivered separately. Wait for me to review the list before taking action.
+```
+
+<span id="create-multiple-listings-in-one-task" aria-hidden="true" className="block h-0" style={{ scrollMarginTop: "var(--scroll-mt)" }} />
+
+### How many listings do I need for 6 SKUs? {#bulk-listings}
+
+Suppose you sell a rugged case, a kickstand case, and a wallet case. Each comes in versions for two phone models. That’s **3 listings and 6 SKUs**. Shoppers pick their phone model on the product page for the case they want.
+
+Use one spreadsheet row per SKU. Give variants of the same product the same style code, then enter the phone model, price, and stock on each row. For color or pattern options, check which variations the category supports and keep variants of the same product on one page.
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261214/de36b278-a742-42f3-84f5-ac782ee81a02.png?x-oss-process=image/format,webp" alt="The Meowgic cat groups phone cases from a spreadsheet into three listings with two phone models each." />
+</Frame>
+
+```text wrap
+Check my TikTok Shop spreadsheet. Group the cases by style code so each case has one listing with a separate SKU for each phone model.
+
+Check the category, required attributes, images, price, and stock. Tell me which products are ready to save as drafts. For anything missing, give me the row number and the field to fill in. Don’t create listings yet.
+```
+
+Once you’ve checked the list, follow up with this request.
+
+```text wrap
+Save the complete listings as drafts. Don’t submit them for review. Give me the product ID for each draft and explain any failures.
+```
+
+<Note>
+  Upload product images to TikTok Shop first. Task can use images already in your shop, but it can’t upload images, videos, or PDFs directly from your device.
+</Note>
+
+You can keep editing a **draft**. When you’re ready, ask Task to **submit it for review** and check the status of each listing. Shoppers can buy the product once the listing is **active**.
+
+## Which actions need your approval?
+
+Checking stock, reviewing orders, and analyzing sales leave your shop unchanged. If you want to see a proposal first, add “Show me the list before you make any changes.”
+
+When Task writes a new title or description, it asks you to approve the wording before updating the listing. If you provide the exact replacement text and specify the product and field, Task can apply it directly.
+
+Task shows you the proposed changes and waits for your approval before taking the following actions.
+
+| Action | What to check |
+| :-- | :-- |
+| Change prices or stock | Current and proposed prices or quantities for each SKU |
+| Create, submit, or deactivate listings in bulk | Which products are included and whether Task will save drafts or submit them for review |
+| Start, change, or end a promotion | Products, discounts, and start and end times |
+| Ship or cancel orders, process returns, or issue refunds | Order IDs, packages, the action to take, and any refund amounts |
+
+<Frame>
+  <ZoomableImage src="https://assets.staticmeow.com/meowgic/static/images/20261214/35cc520a-c2e6-406c-8475-4eda3b012269.png?x-oss-process=image/format,webp" alt="Meowgic Task asks the shop owner to approve a T-shirt price change from $29 to $25." />
+</Frame>
+
+<Tip>
+  After submitting shipments in bulk, ask Task to list any packages that failed. After approving a refund, check the request again to see whether the refund went through.
+</Tip>
+
+<Card title="Read the Task guide" icon="list-checks" href="/tips-tricks/how-to-use-task">
+  Learn how to select a shop, describe what you want to do, and review the results.
+</Card>
+
+## Frequently asked questions
+
+<AccordionGroup>
+  <Accordion title="Can Task delete products or SKUs?">
+    No. To pause sales and keep the product details, ask Task to deactivate the listing.
+  </Accordion>
+  <Accordion title="Can Task change a shipping address or order total?">
+    No. Task can show you order details and a breakdown of charges. It can’t change the address, items, or total on an order or create orders manually.
+  </Accordion>
+  <Accordion title="Can Task create coupons?">
+    Task can look up coupons and vouchers and suggest how much shoppers should spend to qualify for a discount. Use **TikTok Shop Seller Center** to create, edit, or deactivate coupons and vouchers.
+  </Accordion>
+  <Accordion title="How can Task help with a livestream?">
+    Task can suggest products, check stock, and draft a script before you go live. After the stream, Task can analyze sales if you’ve granted access to livestream data. Some metrics are available only to official and marketing accounts.
+
+    Use TikTok’s live tools or seller dashboard to schedule, start, or end a stream, manage comments, or set live-only prices.
+  </Accordion>
+  <Accordion title="Do I need a Meowgic app to use Task?">
+    No. Click **New task** to get started. TikTok Shop doesn’t support adding Meowgic apps to a storefront theme.
+  </Accordion>
+</AccordionGroup>
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Why can Task see a price but not change it?">
+    Ask Task to check the listing status and current promotions. You can change the price directly only if the listing is active and the product isn’t in a promotion.
+
+    If the update still fails, send Meowgic support the product ID, SKU, market, and error message.
+  </Accordion>
+</AccordionGroup>
